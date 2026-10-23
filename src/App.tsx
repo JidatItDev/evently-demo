@@ -15,7 +15,8 @@ import { ConsolidatedAuthProvider } from "@/components/ConsolidatedAuthProvider"
 import { ProtectedRoute } from "@/components/ProtectedRoute";
 
 // Pages
-import EntryScreen from "./pages/EntryScreen";
+import DemoRolePicker from "./pages/DemoRolePicker";
+// import EntryScreen from "./pages/EntryScreen";          // Real email/password login, unrouted for the demo
 // import Index from "./pages/Index";
 import { VerifyEmail } from "./pages/VerifyEmail";
 import Browse from "./pages/Browse";
@@ -91,7 +92,8 @@ function App() {
             <BrowserRouter>
               <Routes>
                 {/* Public Routes */}
-                <Route path="/" element={<EntryScreen />} />
+                <Route path="/" element={<DemoRolePicker />} />
+                {/* <Route path="/" element={<EntryScreen />} /> */}
                 {/* <Route path="/" element={<Index />} /> */}
                 <Route path="/verify-email" element={<VerifyEmail />} />
                 <Route path="/browse" element={<Browse />} />
